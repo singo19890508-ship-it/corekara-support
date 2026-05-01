@@ -1,0 +1,26 @@
+import { NextRequest, NextResponse } from "next/server";
+
+const ADMIN_PASSWORD = "corekara2026";
+const COOKIE_NAME = "corekara_admin";
+
+export async function POST(req: NextRequest) {
+  const { password } = await req.json();
+  if (password !== ADMIN_PASSWORD) {
+    return NextResponse.json({ error: "パスワードが違います" }, { status: 401 });
+  }
+  const res = NextResponse.json({ ok: true });
+  res.cookies.set(COOKIE_NAME, ADMIN_PASSWORD, {
+    httpOnly: true,
+    secure: process.env.NODE_ENV === "production",
+    sameSite: "lax",
+    maxAge: 60 * 60 * 24 * 7,
+    path: "/",
+  });
+  return res;
+}
+
+export async function DELETE() {
+  const res = NextResponse.json({ ok: true });
+  res.cookies.delete(COOKIE_NAME);
+  return res;
+}

@@ -1,0 +1,47 @@
+{
+  "hero": {
+    "badge": "鹿児島限定 セラピストマッチング",
+    "title1": "自分に合う",
+    "titleHighlight": "セラピスト",
+    "title2": "に\n出会える場所。",
+    "description": "鹿児島の鍼灸師・整体師・エステティシャンなど。\nプロフィールをじっくり見て、相性で選べます。",
+    "ctaPrimary": "セラピストを探す",
+    "ctaSecondary": "無料で登録する",
+    "heroImage": "/images/generated/01-hero-therapy.png",
+    "heroBadge": "審査済み登録制"
+  },
+  "features": [
+    {
+      "title": "プロフィールから相性で選ぶ",
+      "desc": "施術スタイル・得意な症状・人柄まで。写真と詳細プロフィールで、自分に合うセラピストを自分のペースで探せます。",
+      "img": "/images/generated/05-consultation.png"
+    },
+    {
+      "title": "審査済みセラピストのみ",
+      "desc": "登録希望者は当社の審査を通過した方のみ掲載。安心してセラピストを探せる環境を整えています。",
+      "img": "/images/generated/06-treatment-room.png"
+    },
+    {
+      "title": "鹿児島特化・地域密着",
+      "desc": "鹿児島県内のセラピストに特化。地元を知り尽くしたセラピストが、あなたの近くにいます。",
+      "img": "/images/generated/09-kagoshima-wellness.png"
+    }
+  ],
+  "pricing": {
+    "duration": "60分",
+    "price": 5000,
+    "note": "消費税込",
+    "points": [
+      "登録料・月額料金は一切なし",
+      "セラピストへの相談・連絡は無料",
+      "追加オプションはセラピストと直接相談"
+    ],
+    "image": "/images/generated/08-relaxed-client.png"
+  },
+  "therapistCta": {
+    "title": "セラピストとして登録しませんか？",
+    "desc": "鹿児島で活動するセラピストの方、コレカラサポートに掲載して新しいお客様と出会いましょう。登録費用は無料です。",
+    "buttonText": "セラピスト登録（無料）",
+    "bgImage": "/images/generated/06-treatment-room.png"
+  }
+}

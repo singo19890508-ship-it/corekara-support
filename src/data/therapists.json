@@ -1,0 +1,72 @@
+[
+  {
+    "id": "1",
+    "name": "田中 美咲",
+    "type": "鍼灸師",
+    "area": "鹿児島市",
+    "specialties": ["自律神経", "冷え性", "美容鍼"],
+    "style": "やさしい系・会話あり",
+    "price": 5000,
+    "rating": 4.9,
+    "reviews": 47,
+    "img": "/images/generated/profile-tanaka-misaki.png",
+    "bio": "鍼灸師として10年のキャリア。自律神経の乱れや冷え性に悩む方を中心に、丁寧なカウンセリングで一人ひとりに合った施術を提供しています。",
+    "published": true
+  },
+  {
+    "id": "2",
+    "name": "山田 健太",
+    "type": "整体師",
+    "area": "鹿児島市",
+    "specialties": ["腰痛", "肩こり", "スポーツ"],
+    "style": "しっかり系・静かに集中",
+    "price": 5000,
+    "rating": 4.8,
+    "reviews": 32,
+    "img": "/images/generated/profile-yamada-kenta.png",
+    "bio": "スポーツ整体を専門とし、アスリートから日常的な腰痛・肩こりに悩む方まで幅広く対応。根本的な原因にアプローチする施術が好評です。",
+    "published": true
+  },
+  {
+    "id": "3",
+    "name": "松本 さくら",
+    "type": "アロマセラピスト",
+    "area": "霧島市",
+    "specialties": ["ストレス", "不眠", "リラクゼーション"],
+    "style": "やさしい系・会話あり",
+    "price": 5000,
+    "rating": 5.0,
+    "reviews": 28,
+    "img": "/images/generated/profile-matsumoto-sakura.png",
+    "bio": "アロマテラピーで心と体をリセット。ストレスや不眠に悩む方に、五感からアプローチする癒しのひとときをお届けします。",
+    "published": true
+  },
+  {
+    "id": "4",
+    "name": "中村 由紀",
+    "type": "エステティシャン",
+    "area": "鹿児島市",
+    "specialties": ["美肌", "毛穴ケア", "エイジングケア"],
+    "style": "やさしい系・会話あり",
+    "price": 5000,
+    "rating": 4.7,
+    "reviews": 19,
+    "img": "/images/generated/profile-nakamura-yuki.png",
+    "bio": "肌本来の力を引き出すフェイシャルエステが専門。丁寧なカウンセリングで、お客様一人ひとりの肌状態に合わせたケアを行います。",
+    "published": true
+  },
+  {
+    "id": "5",
+    "name": "佐藤 浩",
+    "type": "カイロプラクター",
+    "area": "鹿児島市",
+    "specialties": ["姿勢矯正", "頭痛", "首・肩"],
+    "style": "しっかり系・静かに集中",
+    "price": 5000,
+    "rating": 4.9,
+    "reviews": 41,
+    "img": "/images/generated/profile-sato-hiroshi.png",
+    "bio": "20年のキャリアを持つカイロプラクター。姿勢の歪みから来る慢性的な頭痛・肩こりを根本から改善します。",
+    "published": true
+  }
+]
