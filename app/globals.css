@@ -1,0 +1,44 @@
+@import "tailwindcss";
+
+@theme inline {
+  /* ブランドカラー：コレカラサポート */
+  --color-therapy-50:  #f0faf8;
+  --color-therapy-100: #d9f2ed;
+  --color-therapy-200: #b3e5da;
+  --color-therapy-300: #7dd0c0;
+  --color-therapy-400: #48b5a2;
+  --color-therapy-500: #2d9a87;
+  --color-therapy-600: #237a6c;
+  --color-therapy-700: #1e6259;
+  --color-therapy-800: #1b4f48;
+  --color-therapy-900: #19413c;
+
+  --color-warm-50:  #fdf8f0;
+  --color-warm-100: #faeedd;
+  --color-warm-200: #f4d9b0;
+  --color-warm-300: #ecbf7a;
+  --color-warm-400: #e4a04c;
+  --color-warm-500: #dc8530;
+  --color-warm-600: #c46c24;
+  --color-warm-700: #a35620;
+  --color-warm-800: #844622;
+  --color-warm-900: #6d3b1f;
+
+  --color-cream-50:  #fdfbf7;
+  --color-cream-100: #faf6ee;
+  --color-cream-200: #f2e8d5;
+
+  --font-sans: "Noto Sans JP", "Hiragino Kaku Gothic ProN", sans-serif;
+}
+
+:root {
+  --background: #fdfbf7;
+  --foreground: #1a1a1a;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
